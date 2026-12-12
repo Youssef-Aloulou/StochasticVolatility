@@ -2,6 +2,10 @@
 
 > Implementation of the SV-GARCH particle filter and continuous-in-parameters likelihood estimation, with maximum likelihood on S&P 500 data.
 
+![Filtered daily volatility of the S&P 500, 2000-2008: SV-GARCH vs GARCH](images/04_filtered_vol_2000-2008.png)
+
+*Filtered daily volatility of the S&P 500 (2000–2008): SV-GARCH (continuous particle filter, MLE parameters) vs GARCH(1,1), with $|y_t|$ in grey. Generated in `notebooks/04_mle_sp500.ipynb`.*
+
 Group project on stochastic volatility tracking through particle filtering.
 
 This project is based on the research article:
